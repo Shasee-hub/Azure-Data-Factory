@@ -1,0 +1,6 @@
+CustomerID,FirstName,LastName,Email,Phone,City,Country
+C001,Arun,Kumar,arun.kumar@example.com,9876543210,Chennai,India
+C002,Sneha,Raj,sneha.raj@example.com,9123456780,Bangalore,India
+C003,Michael,Smith,michael.smith@example.com,8765432109,New York,USA
+C004,Linda,Johnson,linda.johnson@example.com,7654321098,London,UK
+C005,Wei,Chen,wei.chen@example.com,6543210987,Beijing,China
